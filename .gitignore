@@ -42,3 +42,5 @@ tst/.phpunit.result.cache
 .c9
 /.idea/
 *.iml
+config.bat
+node_modules
